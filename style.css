@@ -1,0 +1,59 @@
+header {
+    text-align: center;
+    min-height:100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1, header p {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center; /* center along row */
+    gap: 24px;
+}
+
+a {
+    color: #4B8F8C;
+}
+
+body {
+    background-color: #2B193D;
+    color: #4B8F8C;
+}
+
+pre {
+    color: #484D6D;
+}
+
+.ascii {
+    margin: 0;
+    font-family:monospace;
+    font-size: 1.5vh;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.left {
+    position: absolute;
+    left: 40px;
+    top: 50vh;
+    transform: translateY(-50%);
+}
+
+.right {
+    position: absolute;
+    right: 40px;
+    top: 50vh;
+    transform: translateY(-50%) scaleX(-1);
+}
+
+@media (max-width: 1100px) {
+    .left {
+        display: none;
+    }
+}
