@@ -5,6 +5,7 @@ header {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    color:#f7f3D5;
 }
 
 header h1, header p {
@@ -15,41 +16,36 @@ nav {
     display: flex;
     justify-content: center; /* center along row */
     gap: 24px;
+    color:#f7f3D5;
 }
 
 a {
-    color: #4B8F8C;
+    color:#f7f3D5;
 }
 
 body {
-    background-color: #2B193D;
-    color: #4B8F8C;
-}
-
-pre {
-    color: #484D6D;
-}
-
-.ascii {
     margin: 0;
-    font-family:monospace;
-    font-size: 1.5vh;
-    line-height: 1.2;
-    text-align: left;
+    min-height: 100vh;
+    background: url("images/back0.png") center / cover no-repeat fixed;
 }
 
-.left {
-    position: absolute;
-    left: 40px;
-    top: 50vh;
-    transform: translateY(-50%);
+body::after {
+    content: "";
+    position:fixed;
+    inset: 0;
+    background: url("images/clouds_ver0.png") center / cover no-repeat;
+    z-index: 2;
+    pointer-events: none;
 }
 
-.right {
-    position: absolute;
-    right: 40px;
-    top: 50vh;
-    transform: translateY(-50%) scaleX(-1);
+.container {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 48px auto;
+    padding: 48 px;
+    background: url("images/back1.png") center / cover no-repeat;
+    border-radius: 16px;
 }
 
 @media (max-width: 1100px) {
